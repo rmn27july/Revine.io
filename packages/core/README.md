@@ -198,24 +198,7 @@ You can take a look at some live examples that can be built using **Refine** fro
 - Visit the [Guides & Concepts](https://refine.dev/docs/guides-concepts/general-concepts/) to get informed about the fundamental concepts.
 - Read more on [Advanced Tutorials](https://refine.dev/docs/advanced-tutorials/) for different usage scenarios.
 
-## Contribution
-
-[Refer to the contribution docs for more information.](https://refine.dev/docs/contributing/#ways-to-contribute)
-
-If you have any doubts related to the project or want to discuss something, then join our [Discord server](https://discord.gg/refine).
-
-## Contributors ♥️ Thanks
-
-We extend our gratitude to all our numerous contributors who create plugins, assist with issues and pull requests, and respond to questions on Discord and GitHub Discussions.
-
-Refine is a community-driven project, and your contributions continually improve it.
-
-<br/>
-
-<a href="https://github.com/refinedev/refine/graphs/contributors">
-  <img src="https://contrib.rocks/image?repo=refinedev/refine&max=400&columns=20" />
-</a>
 
 ## License
 
-Licensed under the MIT License, Copyright © 2021-present Refinedev
+Licensed under the MIT License, Copyright © 2026-present rmn27july
